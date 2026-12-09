@@ -3,10 +3,10 @@
   <p align="center">Continuous monitoring of Security Issues in AWS Env using Steampipe's query-driven rules.
 </p>
   <p align="center">
-    <a href="https://github.com/instriq/calibre/blob/master/LICENSE.md">
+    <a href="https://github.com/lesis-lat/calibre/blob/master/LICENSE.md">
       <img src="https://img.shields.io/badge/license-MIT-blue.svg">
     </a>
-     <a href="https://github.com/instriq/calibre/releases">
+     <a href="https://github.com/lesis-lat/calibre/releases">
       <img src="https://img.shields.io/badge/version-0.0.1-blue.svg">
     </a>
   </p>
@@ -158,7 +158,7 @@ Extending Calibre is as easy as this!
 
 ### Contribution
 
-Your contributions and suggestions are heartily ♥ welcome. [See here the contribution guidelines.](/.github/CONTRIBUTING.md) Please, report bugs via [issues page](https://github.com/instriq/sentra/issues) and for security issues, see here the [security policy.](/SECURITY.md) (✿ ◕‿◕)
+Your contributions and suggestions are heartily ♥ welcome. [See here the contribution guidelines.](/.github/CONTRIBUTING.md) Please, report bugs via [issues page](https://github.com/lesis-lat/sentra/issues) and for security issues, see here the [security policy.](/SECURITY.md) (✿ ◕‿◕)
 
 ---
 
